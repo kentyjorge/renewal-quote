@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "main/default",
+      "default": true
+    }
+  ],
+  "name": "renewal-quote",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "66.0"
+}
